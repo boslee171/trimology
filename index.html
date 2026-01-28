@@ -1,0 +1,712 @@
+<!doctype html>
+<html>
+<head><meta name="robots" content="index, follow">
+<style>
+    .background-container-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:9999998;display:flex;align-items:center;justify-content:center}
+    .modal-img-custom{width:90%;max-width:550px;border-radius:10px}
+    @media(max-width:768px){.desktop-only{display:none}}
+    @media(min-width:769px){.mobile-only{display:none}}
+    html, body { opacity: 1 !important; visibility: visible !important; display: block !important; }
+</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://trimology.solutions/css/vsl.css" rel="stylesheet" type="text/css">
+<link href="https://trimology.solutions/css/common.css" rel="stylesheet" type="text/css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+<link rel="preload" as="image" href="https://trimology.solutions/images/vslsec1.jpg">
+<link rel="preload" as="image" href="https://trimology.solutions/images/sec1-mob.jpg">
+
+<script src="https://trimology.solutions/js/utils.js"></script>
+
+
+</head>
+
+<body class="pageVsl">
+<div class="background-container-overlay" id="campaignOverlay">
+    <a href="https://hop.clickbank.net/?affiliate=ombotaq&vendor=trimology">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_desktop.png" class="modal-img-custom desktop-only" alt="Promo">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_mobile.png" class="modal-img-custom mobile-only" alt="Promo">
+    </a>
+</div>
+<div class="ovrfl">	
+<div class="vslsec1 flt">
+	<div class="container bdinpad position">
+    	<p class="vsls1hding">"Inspired by traditional wellness practices. <br>
+        <span>Helps maintain a healthy metabolic rate"</span><img src="https://trimology.solutions/images/vsls1img.png" alt="" class="vsls1img" width="86px" height="64px"></p>
+        
+        <div class="vslvideobx">
+        	<p class="vslvideobxtxt"><img src="https://trimology.solutions/images/lftspeaker.png" alt="" class="lftspeaker" width="28px" height="23px"> Please wait upto 10 seconds for the video to load. Make&nbsp;sure your speakers are on
+            <img src="https://trimology.solutions/images/rgtspeaker.png" alt="" class="rgtspeaker" width="28px" height="23px"></p>
+            
+            <div id="vslvideobox"></div>
+
+          <!-- INLINE script runs during parse, before first paint -->
+          <script>
+            (function() {
+              // 1) Small viewport breakpoint
+            var isSmallViewport = window.matchMedia('(max-width: 575px)').matches;
+            // 2) Touch support
+            var hasTouch       = ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
+            // 3) Coarse pointer (finger) input
+            var isCoarsePtr    = window.matchMedia('(pointer: coarse)').matches;
+            // 4) Newer Client Hint flag (Chrome/Edge on HTTPS)
+            var uaDataMobile   = navigator.userAgentData && navigator.userAgentData.mobile;
+
+            // Only mobile if viewport is small AND one of the touch indicators is present
+            var isMobile = isSmallViewport && (hasTouch || isCoarsePtr || uaDataMobile);
+
+              // 2) Grab container
+              var box = document.getElementById('vslvideobox');
+              if (!box) return;
+
+              // 3) Compute padding & video ID
+              var padding = isMobile ? '177.78%' : '56.25%';
+              var videoId = isMobile ? '1103748254' : '1103139342';
+
+              // 4) Apply styles and inject HTML
+              box.style.cssText = 'padding:' + padding + ' 0 0 0;position:relative;';
+              box.innerHTML = ''
+                + '<iframe '
+                +   'src="https://player.vimeo.com/video/' + videoId
+                    + '?badge=0&autopause=0&player_id=0&app_id=58479&muted=0" '
+                +   'frameborder="0" '
+                +   'allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" '
+                +   'referrerpolicy="strict-origin-when-cross-origin" '
+                +   'style="position:absolute;top:0;left:0;width:100%;height:100%;" '
+                +   'title="Lead 2_Trimology + VSL_V2">'
+                + '</iframe>';
+            })();
+          </script>
+
+          <!-- Vimeo player API -->
+          <script src="https://player.vimeo.com/api/player.js"></script>
+        </div>
+        
+    </div>
+</div>
+<div class="vslsec2 flt timerDelayed">
+	<div class="container bdinpad">
+        <section class="timerDelayed">
+    	<p class="bdhding1">Claim Your Discounted Trimology Weight<sup>®</sup>
+		Below While Supplies Last</p>
+    	<p class="counter" id="stopwatch">9.59</p>
+        </section>
+
+        <div class="pkgcontainer timerDelayed">
+            <div class="pkg1">
+                <a href="#">
+                    <p class="bestvalue">Best Value</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1 adtopmar">Buy 6 Bottles</p>
+                        <p class="pkg1-hding2">180-day supply</p>
+
+                        <div class="pkg1imgbx">
+                            <img src="https://trimology.solutions/dtc/images/pkg1.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                            <img src="https://trimology.solutions/dtc/images/pkg1-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                            <div class="save"><p>Save<br><span>65%</span></p></div>
+                        </div>
+                    </div>
+
+                    <div class="pkgrgt">
+                        <ul class="pkgprclist">
+                            <li>$49</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list">
+                            <li><img src="https://trimology.solutions/images/pkglicon1.png" alt="" width="37px" height="37px"> Just $1.63 per day </li>
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$424</span>   $294</p>
+                    </div>
+                </a>
+            </div>
+            <div class="pkg2">
+                <a href="#">
+                    <p class="mostpopular">Most Popular</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1">Buy 3 Bottles</p>
+                        <p class="pkg1-hding2">90-day supply</p>
+
+                        <img src="https://trimology.solutions/images/pkg2.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                        <img src="https://trimology.solutions/images/pkg2-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                    </div>
+
+                    <div class="pkgrgt">
+                        <ul class="pkgprclist">
+                            <li>$59</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list pkg2list">
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$217</span>   $177</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="pkg3">
+                <a href="#">
+                    <p class="starter">Starter</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1">Buy 2 Bottles</p>
+                        <p class="pkg1-hding2">60-day supply</p>
+                        <img src="https://trimology.solutions/dtc/images/pkg3-235.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                        <img src="https://trimology.solutions/dtc/images/pkg3-235-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                    </div>
+
+                    <div class="pkgrgt adtopmar">
+                        <ul class="pkgprclist">
+                            <li>$79</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list pkg2list">
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$165</span>   $158</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    
+    	<p class="vsls2subhding bdfont4">Our Customers Say</p>
+        <img src="https://trimology.solutions/images/stars2.png" alt="" class="stars2" width="152px" height="25px">
+        <p class="bdfont txlncntr">Based On <strong>79,200+</strong> Reviews!</p>
+    	<p class="vsls2txt bdfont"><span class="span1">Number of Bottles: <span class="span2">1,017</span>   Sellout&nbsp;Risk:&nbsp;<strong class="red">High</strong></span></p>
+    
+    </div>
+</div>
+<div class="vslsec3 flt timerDelayed">
+	<div class="container bdinpad">
+    	<div class="mbbx">
+        	<div class="mbbx-in">
+            	<img src="https://trimology.solutions/images/mbseal.png" alt="" class="mbseal" width="161px" height="161px">
+                
+                <p class="mbbxhding">180-Day "Feel It Or It's Free" Guarantee</p>
+                
+                <p class="bdfont mbbxtxt">Plus, your order is fully backed by our<br class="hide-767"> 
+                <strong>180-day, no-questions-asked, 100% money-back guarantee.</strong></p>
+                
+                <p class="bdfont mar1">That means you have a full 180 days to experience everything 
+                <strong>Trimology</strong> can do for you.</p>
+                
+                <p class="bdfont mar1">Watch the pounds drop.</p>
+                
+                <p class="bdfont mar1">Feel your energy return.</p>
+            </div>
+        </div>
+        
+        <img src="https://trimology.solutions/images/seals.png" alt="" class="seals" width="701px" height="143px">
+        
+    </div>
+</div>
+<div class="vslsec4 flt timerDelayed">
+	<div class="container bdinpad">
+    	<div class="vsls4bx">
+        	<img src="https://trimology.solutions/images/vsls4bxicon.png" alt="" class="vsls4bxicon" width="83px" height="70px">
+            <div class="vsls4bx-innner">
+            	<div class="triangle-right"></div>
+                <p class="vsls4bx-hding">Order 6 Bottles Now & Get <span>FREE SHIPPING</span> Too!</p>
+                <p class="vsls4bx-txt">*96% Of Customers Order 6&nbsp;Bottles (Recommended)</p>
+            </div>
+        </div>
+        
+        <img src="https://trimology.solutions/images/stars2.png" alt="" class="vsls4stars" width="152px" height="25px">
+        
+        <p class="vsls4hding">100% Quality Assurance</p>
+        
+        <p class="bdfont mar1 txlncntr">When you choose Trimology, you’re not just buying another weight loss supplement…you’re investing 
+        in a product that’s been crafted with obsessive attention to detail. </p>
+        
+        <p class="bdfont mar1 txlncntr">Every batch is produced in state-of-the-art facilities, using only the highest quality, 
+        clinically-tested ingredients to ensure maximum effectiveness and safety.</p>
+        
+        <p class="bdfont mar1 txlncntr">We don’t mess around when it comes to quality. </p>
+        
+        <p class="bdfont mar1 txlncntr">From the sourcing of each ingredient to the final seal on the bottle, every step of the process is designed to meet the strictest standards. </p>
+        
+        <p class="bdfont mar1 txlncntr">Because when it comes to your health, “good enough” isn’t good enough.</p>
+        
+        <p class="bdfont mar1 txlncntr">With Trimology, you can feel confident knowing you’re getting a product that’s been engineered to deliver real results…every single time. </p>
+        
+        <p class="bdfont mar1 txlncntr">That’s our promise to you.</p>
+        
+        <ul class="vsls4list">
+        	<li><img src="https://trimology.solutions/images/vsls4-seal1.png" alt="" class="vsls4-seal" width="135px" height="137px"></li>
+            <li><img src="https://trimology.solutions/images/vsls4-seal2.png" alt="" class="vsls4-seal" width="135px" height="137px"></li>
+            <li><img src="https://trimology.solutions/images/vsls4-seal3.png" alt="" class="vsls4-seal" width="135px" height="137px"></li>
+            <li><img src="https://trimology.solutions/images/vsls4-seal4.png" alt="" class="vsls4-seal" width="135px" height="137px"></li>
+            <li><img src="https://trimology.solutions/images/vsls4-seal5.png" alt="" class="vsls4-seal" width="135px" height="137px"></li>
+            <li><img src="https://trimology.solutions/images/vsls4-seal6.png" alt="" class="vsls4-seal" width="135px" height="137px"></li>
+        </ul>
+        
+        <a href="#cta" class="vsls4btn timerDelayed">YES! I’m Ready To <br class="show-767">Try Trimology Weight<sup>®</sup> <img src="https://trimology.solutions/images/btnarw.png" alt="" class="btnarw" width="13px" height="17px"></a>
+        
+    </div>
+</div>
+<div class="vslsec5 flt timerDelayed" >
+	<div class="container bdinpad">
+    	<p class="vsls5hding">Real Trimology Weight<sup>®</sup> Users.<br class="hide-767">
+		Life Changing Results.</p>
+        
+        <div class="vsltbx">
+        	<img src="https://trimology.solutions/images/vsllftqt.png" alt="" class="vsllftqt" width="46" height="38">
+            <img src="https://trimology.solutions/images/vslt1.png" alt="" class="vsltimg" width="210px" height="216px">
+            <p class="vsltbxtxt1"><img src="https://trimology.solutions/images/stars2.png" alt="" class="vsls5stars" width="114px" height="20px"> <br class="show-479">
+            Verified Purchase <img src="https://trimology.solutions/images/vficon.png" alt="" class="vslvficon" width="19px" height="19px"></p>
+            <p class="vsltbxtxt2 bdfont">"I used to hide Oreos in my desk drawer for my 3pm crash. My&nbsp;coworkers joked about my 'secret stash' 
+            but it wasn't funny to me. Now? That desperate sugar craving never shows up. I&nbsp;actually forgot about a chocolate bar in my purse last week... 
+            WHO FORGETS ABOUT CHOCOLATE? My energy stays steady all day, and I'm not white-knuckling through afternoons anymore."</p>
+            <p class="vsltbxtxt3">Monica.</p>
+        </div>
+        
+        <div class="vsltbx">
+        	<img src="https://trimology.solutions/images/vsllftqt.png" alt="" class="vsllftqt" width="46" height="38">
+            <img src="https://trimology.solutions/images/vslt2.png" alt="" class="vsltimg" width="210px" height="216px">
+            <p class="vsltbxtxt1"><img src="https://trimology.solutions/images/stars2.png" alt="" class="vsls5stars" width="114px" height="20px"> <br class="show-479">
+            Verified Purchase <img src="https://trimology.solutions/images/vficon.png" alt="" class="vslvficon" width="19px" height="19px"></p>
+            <p class="vsltbxtxt2 bdfont">"My granddaughter asked why I could play with her longer now. Nearly cried right there. 
+            Used to need a 'grandma break' after 20&nbsp;minutes of chase. Now? We do the whole playground. I can get up and down from the 
+            floor without wanting to die. Even started joining their weekend hikes. It's not just about looking better... 
+            it's about having the energy to actually LIVE again."</p>
+            <p class="vsltbxtxt3">Patricia. </p>
+        </div>
+        
+        <div class="vsltbx">
+        	<img src="https://trimology.solutions/images/vsllftqt.png" alt="" class="vsllftqt" width="46" height="38">
+            <img src="https://trimology.solutions/images/vslt3.png" alt="" class="vsltimg" width="210px" height="216px">
+            <p class="vsltbxtxt1"><img src="https://trimology.solutions/images/stars2.png" alt="" class="vsls5stars" width="114px" height="20px"> <br class="show-479">
+            Verified Purchase <img src="https://trimology.solutions/images/vficon.png" alt="" class="vslvficon" width="19px" height="19px"></p>
+            <p class="vsltbxtxt2 bdfont">"I forgot what it felt like to be in control until I wasn't thinking about food all the time. 
+            I&nbsp;used to sneak sweets after dinner and hate myself by morning. Now I finish meals and feel... done. That&nbsp;peace? 
+            That's the real win. Plus my joints don't ache every morning, and I actually wake up feeling rested. My&nbsp;husband says I&nbsp;smile more. 
+            He's probably right."</p>
+            <p class="vsltbxtxt3">Sonia. </p>
+        </div>
+    
+    </div>
+</div>   
+<div class="vslsec2 flt timerDelayed" id="cta">
+	<div class="container bdinpad">
+        <section class="timerDelayed">
+    	<p class="bdhding1">Claim Your Discounted Trimology Weight<sup>®</sup>
+		Below While Supplies Last</p>
+    	<p class="counter" id="stopwatch2">9.59</p>
+        </section>
+
+        <div class="pkgcontainer timerDelayed">
+            <div class="pkg1">
+                <a href="#">
+                    <p class="bestvalue">Best Value</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1 adtopmar">Buy 6 Bottles</p>
+                        <p class="pkg1-hding2">180-day supply</p>
+
+                        <div class="pkg1imgbx">
+                            <img src="https://trimology.solutions/dtc/images/pkg1.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                            <img src="https://trimology.solutions/dtc/images/pkg1-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                            <div class="save"><p>Save<br><span>65%</span></p></div>
+                        </div>
+                    </div>
+
+                    <div class="pkgrgt">
+                        <ul class="pkgprclist">
+                            <li>$49</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list">
+                            <li><img src="https://trimology.solutions/images/pkglicon1.png" alt="" width="37px" height="37px"> Just $1.63 per day </li>
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$424</span>   $294</p>
+                    </div>
+                </a>
+            </div>
+            <div class="pkg2">
+                <a href="#">
+                    <p class="mostpopular">Most Popular</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1">Buy 3 Bottles</p>
+                        <p class="pkg1-hding2">90-day supply</p>
+
+                        <img src="https://trimology.solutions/images/pkg2.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                        <img src="https://trimology.solutions/images/pkg2-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                    </div>
+
+                    <div class="pkgrgt">
+                        <ul class="pkgprclist">
+                            <li>$59</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list pkg2list">
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$217</span>   $177</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="pkg3">
+                <a href="#">
+                    <p class="starter">Starter</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1">Buy 2 Bottles</p>
+                        <p class="pkg1-hding2">60-day supply</p>
+                        <img src="https://trimology.solutions/dtc/images/pkg3-235.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                        <img src="https://trimology.solutions/dtc/images/pkg3-235-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                    </div>
+
+                    <div class="pkgrgt adtopmar">
+                        <ul class="pkgprclist">
+                            <li>$79</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list pkg2list">
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$165</span>   $158</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    
+    	<p class="vsls2subhding bdfont4">Our Customers Say</p>
+        <img src="https://trimology.solutions/images/stars2.png" alt="" class="stars2" width="152px" height="25px">
+        <p class="bdfont txlncntr">Based On <strong>79,200+</strong> Reviews!</p>
+    	<p class="vsls2txt bdfont"><span class="span1">Number of Bottles: <span class="span2">1,017</span>   Sellout&nbsp;Risk:&nbsp;<strong class="red">High</strong></span></p>
+    
+    </div>
+</div>   
+
+<div class="vslsec6 flt timerDelayed">
+	<div class="container bdinpad">
+    	<div class="mbbx">
+        	<div class="mbbx-in">
+            	<img src="https://trimology.solutions/images/mbseal.png" alt="" class="mbseal" width="161px" height="161px">
+                
+                <p class="mbbxhding">180-Day "Feel It Or It's Free" Guarantee</p>
+                
+                <p class="bdfont mbbxtxt">Plus, your order is fully backed by our<br> 
+                <strong>180-day, no-questions-asked, 100% money-back guarantee.</strong></p>
+                
+                <p class="bdfont mar1">That means you have a full 180 days to experience everything 
+                <strong>Trimology</strong> can do for you.</p>
+                
+                <p class="bdfont mar1">Watch the pounds drop.</p>
+                
+                <p class="bdfont mar1">Feel your energy return.</p>
+            </div>
+        </div>
+        
+        <img src="https://trimology.solutions/images/seals.png" alt="" class="seals" width="701px" height="143px">        
+    
+    </div>
+</div> 
+  
+<div class="vslsec7 flt timerDelayed">
+	<div class="container bdinpad">
+    	<p class="bdhding1">Frequently Asked Questions</p>
+    
+    	<div id="accordion">
+              <h3>How does Trimology actually work?</h3>
+              <div  id="acc-cont">              	
+                <div class="accord-txt">
+                    <div class="accordline"></div>
+                    <p class="bdfont">The science is surprisingly simple. Many women over 35 aren't gaining weight because of their choices... 
+                    they're gaining because their internal signaling system is broken.</p>
+                    
+                    <p class="bdfont mar1">Your metabolism depends on signals between your gut, brain, hormones, and fat cells… telling your body when to burn fat, store it, 
+                    or feel&nbsp;full.</p>
+                    
+                    <p class="bdfont mar1">But starting in your mid-30s, specific microbes … especially the ones that produce butyrate, regulate hunger, and control inflammation...start disappearing.</p>
+                    
+                    <p class="bdfont mar1">And when those signals break down... you store more fat... crave more sugar... and feel tired no matter how well you eat or how hard you try.</p>
+                    
+                    <p class="bdfont mar1">Trimology feeds and restores those missing microbial strains... using a blend of resistant starch from potato and chicory root... 
+                    plus our Signal Reset Triad and additional compounds that support your hormones, gut lining, and energy systems.</p>
+                    
+                    <p class="bdfont mar1">It's not about forcing weight loss. It's about helping your body remember how to work. The way it did before stress, age, and restriction got in the way.</p>
+    
+                </div>                
+              </div>
+              
+              <h3>Who should take Trimology?</h3>
+              <div  id="acc-cont">              	
+                <div class="accord-txt">
+                    <div class="accordline"></div>
+                    <p class="bdfont">If you're over 35 ... especially if you've noticed that your body no longer responds like it used to... 
+                    if you feel bloated, tired, puffy... or like hunger is calling the shots... or if you've tried everything from calorie apps 
+                    to intense workouts and still feel stuck... then Trimology was made for you.</p>
+                    
+                    <p class="bdfont mar1">This formula is ideal for women in perimenopause, menopause, 
+                    post-pregnancy... or anyone who feels like their metabolism has been stuck in reverse.</p>
+    
+                </div>                
+              </div>
+              
+              <h3>What about men? Can they take Trimology too?</h3>
+              <div  id="acc-cont">              	
+                <div class="accord-txt">
+                    <div class="accordline"></div>
+                    <p class="bdfont">Absolutely. While we created Trimology for the unique shifts women face after 35... the core mechanism ... 
+                    restoring the BioSignal Network ... works the same in men.</p>
+                    
+                    <p class="bdfont mar1">In fact, many of our female customers say their husbands "borrowed a few capsules"... 
+                    and now they're ordering their own bottles. Some borrow it so often, we just tell couples to get an extra supply.</p>   
+                </div>                
+              </div>
+              
+              <h3>What happens after I click the button below?</h3>
+              <div  id="acc-cont">              	
+                <div class="accord-txt">
+                    <div class="accordline"></div>
+                    <p class="bdfont">Once you choose your package, you'll be taken to our 100% secure checkout page. No auto-billing. 
+                    No hidden fees. Just a one-time order for the package you choose.</p>
+                    
+                    <p class="bdfont mar1">Your bottles ship within 24 hours... and typically arrive in 5 to 7&nbsp;business&nbsp;days, in a discreet box. You're less than 
+                    a week away from resetting your metabolism at the source.</p>
+    
+                </div>                
+              </div>
+              
+              <h3>Will it work for me?</h3>
+              <div  id="acc-cont">              	
+                <div class="accord-txt">
+                    <div class="accordline"></div>
+                    <p class="bdfont">Here's what we know: Trimology doesn't mask symptoms. It goes to your BioSignal Network. 
+                    Even if your last three programs failed you... Trimology works differently. Because it starts at the signal.</p>
+                    
+                    <p class="bdfont mar1">And most women start noticing the shift within the first few days... even before the scale moves.</p>
+                    
+                    <p class="bdfont mar1">You know that moment when you realize something's... different? When you actually have to THINK about 
+                    the last time you felt bloated? Or needed an afternoon nap? Or caved to that moment where pizza feels like medicine?? That's what's coming.</p>
+                    
+                    <p class="bdfont mar1">But if for any reason you're not thrilled... you're protected by our 180-day, no-questions-asked guarantee. 
+                    Try Trimology for a full six months. If you don't feel the difference... just reach out to our support team. You'll get every penny back. 
+                    No&nbsp;hassle. No&nbsp;returns&nbsp;required. No&nbsp;risk.</p>
+                    
+                    <p class="bdfont mar1">You have nothing to lose... and everything to regain.</p>
+    
+                </div>                
+              </div>
+              
+              <h3>How long will Trimology be available?</h3>
+              <div  id="acc-cont">              	
+                <div class="accord-txt">
+                    <div class="accordline"></div>
+                    <p class="bdfont">Honestly... we're never sure. We use pharmaceutical-grade strains of Clostridium butyricum... stabilized Akkermansia... 
+                    and a custom-engineered resistant starch complex.</p>
+                    
+                    <p class="bdfont mar1">Each batch takes weeks to culture, stabilize, and blend under GMP-certified conditions. We can only produce 
+                    in small runs. And with over 147,000 women using Trimology ... and thousands more discovering it every day... we sell out fast.</p>
+                    
+                    <p class="bdfont mar1">And when we do... it can take up to 3 months to restock. That's why it's smart to stock up now while 
+                    we still have bottles available. Especially since every order is backed by our 180-day guarantee.</p>
+    
+                </div>                
+              </div>
+              
+              <h3>So what do I do now?</h3>
+              <div  id="acc-cont">              	
+                <div class="accord-txt">
+                    <div class="accordline"></div>
+                    <p class="bdfont">That part's easy. Just click one of the buttons below and choose your package. Most women choose the 6-bottle option... 
+                    because it gives your body the full 180 days to reset at the biological level... and it offers the biggest savings.</p>
+                    
+					<p class="bdfont mar1">Then just enter your information on the next page. Your order will ship right away. And in just a few days... 
+                    you'll have Trimology in your hands. That's when everything changes.</p>
+    
+                </div>                
+              </div>
+              
+        </div>
+
+        <section class="timerDelayed">
+        <p class="bdhding1 mar2">Claim Your Discounted Trimology Weight<sup>®</sup>
+		Below While Supplies Last</p>
+    	<p class="counter" id="stopwatch3">9.59</p>
+        </section>
+
+        <div class="pkgcontainer timerDelayed">
+            <div class="pkg1">
+                <a href="#">
+                    <p class="bestvalue">Best Value</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1 adtopmar">Buy 6 Bottles</p>
+                        <p class="pkg1-hding2">180-day supply</p>
+
+                        <div class="pkg1imgbx">
+                            <img src="https://trimology.solutions/dtc/images/pkg1.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                            <img src="https://trimology.solutions/dtc/images/pkg1-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                            <div class="save"><p>Save<br><span>65%</span></p></div>
+                        </div>
+                    </div>
+
+                    <div class="pkgrgt">
+                        <ul class="pkgprclist">
+                            <li>$49</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list">
+                            <li><img src="https://trimology.solutions/images/pkglicon1.png" alt="" width="37px" height="37px"> Just $1.63 per day </li>
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$424</span>   $294</p>
+                    </div>
+                </a>
+            </div>
+            <div class="pkg2">
+                <a href="#">
+                    <p class="mostpopular">Most Popular</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1">Buy 3 Bottles</p>
+                        <p class="pkg1-hding2">90-day supply</p>
+
+                        <img src="https://trimology.solutions/images/pkg2.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                        <img src="https://trimology.solutions/images/pkg2-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                    </div>
+
+                    <div class="pkgrgt">
+                        <ul class="pkgprclist">
+                            <li>$59</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list pkg2list">
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$217</span>   $177</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="pkg3">
+                <a href="#">
+                    <p class="starter">Starter</p>
+
+                    <div class="pkglft">
+                        <p class="pkg1-hding1">Buy 2 Bottles</p>
+                        <p class="pkg1-hding2">60-day supply</p>
+                        <img src="https://trimology.solutions/dtc/images/pkg3-235.png" alt="" class="pkgbtl hide-767" width="298px" height="194px">
+                        <img src="https://trimology.solutions/dtc/images/pkg3-235-mob.png" alt="" class="pkgbtl show-767" width="224px" height="194px">
+                    </div>
+
+                    <div class="pkgrgt adtopmar">
+                        <ul class="pkgprclist">
+                            <li>$79</li>
+                            <li>per<br> bottle</li>
+                        </ul>
+                        <ul class="pkg1list pkg2list">
+                            <li class="moneyback"><img src="https://trimology.solutions/images/pkglicon2.png" alt="" width="37px" height="37px"> 180 Days Money Back</li>
+
+                        </ul>
+                        <img src="https://trimology.solutions/images/pkgbtn.png" alt="" class="pkg1btn" width="277px" height="72px">
+                        <img src="https://trimology.solutions/images/cards.png" alt="" class="pkg1cards" width="193px" height="27px">
+                        <p class="total">Total: <span class="strikeout">$165</span>   $158</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    
+    	<p class="vsls2subhding bdfont4">Our Customers Say</p>
+        <img src="https://trimology.solutions/images/stars2.png" alt="" class="stars2" width="152px" height="25px">
+        <p class="bdfont txlncntr">Based On <strong>79,200+</strong> Reviews!</p>
+    	<p class="vsls2txt bdfont"><span class="span1">Number of Bottles: <span class="span2">1,017</span>   Sellout&nbsp;Risk:&nbsp;<strong class="red">High</strong></span></p>
+        
+    </div>
+</div>
+    <footer class="flt">
+        <div class="container bdinpad">
+            <ul class="ftrlist">
+                <li><a href="#">Privacy</a> </li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Return Policy</a></li>
+                <li><a href="#">Disclaimer </a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="ftrtxt">
+                <p class="mt-2">ClickBank is the retailer of this product. CLICKBANK® is a registered trademark of Click Sales, Inc., a Delaware corporation located at 1444 S. Entertainment Ave., Suite 410 Boise, ID 83709, USA and used by permission. ClickBank’s role as retailer does not constitute an endorsement, approval or review of this product or any claim, statement or opinion used in promotion of this product.</p>
+
+                <p class="mt-2">Statements on this website have not been evaluated by the Food and Drug Administration. Products are not intended to diagnose, treat, cure or prevent any disease. If you are pregnant, nursing, taking medication, or have a medical condition, consult your physician before using our products.</p>
+
+                <p class="mt-2">Testimonials, case studies, and examples found on this page are results that have been forwarded to us by users of "Trimology" products and related products are not intended to represent or guarantee that anyone will achieve the same or similar results.</p>
+
+                <p class="mt-2">For Product Support, please contact the vendor <a class="link-on-dark" href="#">here</a>.<br>For Order Support, please contact ClickBank <a class="link-on-dark" href="#" target="blank">here</a>.</p>
+            </div>
+
+            <p class="ftrtxt">Copyright © <script data-cfasync="false" src="https://trimology.solutions/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">var year = new Date();document.write(year.getFullYear());</script> | All&nbsp;Rights&nbsp;Reserved.</p><br />
+        </div>
+    </footer>
+    <span id=disclaimer></span>
+
+    
+</div> 
+<script src="https://trimology.solutions/js/jquery-3.7.1.min.js"></script>
+<script src="https://trimology.solutions/js/jquery-ui.js"></script>
+<script type="text/javascript">
+	$(document).ready(function(e) {			
+	
+		jQuery('#accordion').accordion({ collapsible:true, active:false, autoHeight:false, disabled:true});
+		$("#accordion h3.ui-accordion-header:first-child").addClass('active');
+		$("#acc-cont").css('display', 'block');
+		jQuery('#accordion h3.ui-accordion-header').click(function(){
+		  jQuery(this).next().slideToggle();
+		  if ($(this).hasClass("active")) {
+			$(this).removeClass("active");			
+		  }
+		  else{
+			$(this).addClass("active");				
+		  }
+		});   
+
+	
+    });		
+	
+</script>
+<script src="https://trimology.solutions/js/vsl.js?v=0.3"></script>
+
+
+<iframe src="https://go.maxweb.com/conversion/iframe/?a=11667&token=55fcd075768e212a33525a1231b8db25" height="1" width="1" frameborder="0"></iframe>
+
+<script src="https://trimology.solutions/js/tracking.js"></script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"b7c15a87a0fb43bd9e6bd5182fd1d475","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
